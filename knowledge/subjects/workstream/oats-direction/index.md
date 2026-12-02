@@ -7,6 +7,7 @@ Subject file: [OATS direction](/subjects/workstream/oats-direction.md)
 
 ## In this workstream
 
+* [aweb app](/subjects/system/aweb-app.md) - The aweb app, the joined product's interface (desktop, web and mobile), and its design system, the oats.aweb-design capability.
 * [oats.authoring package](/subjects/system/oats-authoring.md) - Authoring guidance: skills for routing capability work, writing Agent Skills and writing souls.
 * [OATS Desktop](/subjects/system/oats-desktop.md) - The OATS Desktop app: it renders the kernel's model and drives it through the kernel's JSON verbs.
 * [OATS kernel and CLI](/subjects/system/oats-kernel.md) - The OATS kernel and the `oats` CLI: souls, instances, capabilities and the hook contracts between them, spawn, launch and retirement.
