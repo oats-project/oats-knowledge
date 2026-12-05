@@ -1,5 +1,9 @@
 # oats-aweb-expert log
 
+## 2026-12-05
+
+* **Creation**: three delivery lessons from a wake-loss investigation: [a mid-turn channel go-ahead does not lift a boundary in Claude auto mode](/nodes/oats-aweb-expert/lessons/a-mid-turn-channel-go-ahead-does-not-lift-a-boundary-in-claude-auto-mode.md), [pi shows mid-run mail after the final message](/nodes/oats-aweb-expert/lessons/pi-shows-mid-run-mail-after-the-final-message.md) and [a respawn under a retired name reads identity_mismatch for an hour](/nodes/oats-aweb-expert/lessons/a-respawn-under-a-retired-name-reads-identity-mismatch-for-an-hour.md). Evidence: session transcripts, delivery marks, installed and published sources, and three short rehearsals.
+
 ## 2026-10-30
 
 * **Fix**: Maintainer review of oats-knowledge#233 corrected the cause in [real-aw pins aging with the installed client](/nodes/oats-aweb-expert/lessons/real-aw-pins-age-with-the-installed-client.md): aw 1.36.43 removed the external-home allowlist, so the `team join` refusal was removed rather than reordered. Read on GitHub in awebai/aweb at revision `14111b5b` and tags `aw-v1.36.42`, `aw-v1.36.43` and `aw-v1.36.49`. The harvest left this for the owner; the observation and the rule are unchanged, and this node's owner may still extend the concept. Not human acceptance.
