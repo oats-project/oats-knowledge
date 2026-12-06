@@ -9,4 +9,5 @@ Subject file: [aweb](/subjects/system/aweb.md)
 
 ### lesson
 
+* [aw mail reply takes the id of a message you received; to continue a thread you started, send with --conversation-id alone](/claims/lessons/aw-mail-reply-takes-a-received-message-id.md) - `aw mail reply <id>` refuses an id of a message you sent, and `aw mail send --conversation-id` refuses `--to` and `--subject`; a script that deletes its draft after a failed send in an && chain loses the body.
 * [aw whoami can report a did with no alias, so a reader of it must not assume one](/claims/lessons/aw-whoami-can-report-a-did-with-no-alias.md) - At aw 1.36.59 whoami leaves `alias` out when neither the team membership nor the identity's address names one, while the did still comes from the certificate or identity.yaml; the messaging:mail decision has oats.aweb's mail read report such an identity as identity-unreadable rather than answer an empty or made-up alias.
