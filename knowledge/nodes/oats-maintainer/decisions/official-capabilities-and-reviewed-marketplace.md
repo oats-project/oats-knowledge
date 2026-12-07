@@ -42,6 +42,9 @@ through), but nobody had stated that this list is *what defines officialness*.
 3. **The kernel keeps only what describes the layout it itself creates**
    (the instance-boundary and work-mode briefings). Operational skills and the
    "you run on OATS" briefing are the core's; the kernel ships no copy.
+   **Superseded 2026-12-07** by
+   [the core capability is an optional default and carries the work briefing](/nodes/oats-maintainer/decisions/the-core-capability-is-an-optional-default-and-carries-the-work-briefing.md):
+   the two briefings are the core's too, and the kernel keeps no instruction text.
 4. **Setup knowledge travels as a soul.** `oats.setup` is declared by the
    souls that operate a deployment — the operator expert and the
    deployment's setup admin — so setup is a conversation with a soul that has
